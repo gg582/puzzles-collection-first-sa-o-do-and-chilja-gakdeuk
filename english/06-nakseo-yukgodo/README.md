@@ -1,3 +1,9 @@
+## Interpretive stance: the existing scholarly reading by default, reconstructions as hypotheses
+
+- **Default reading**: judged from the plate and its notes alone, the Nakseo Yukgodo is best read, as existing scholarship reads it, as a **Choyukche-ga (초육체가) series problem**. The commentary in the published translation of the *Gusuryak* Kun (坤) volume (tr. Jeong Hae-nam and Heo Min, Gyowusa) reads the diagram as the series 1+(6+12+18+…), in which rings of 6, 12, 18, … successively wrap the center 1. The printed notes (共積二百七十, 枚外周五十四數, 逓加洛書數六倍, 虛一則二百七十數) and the handwritten 來積法 likewise deal with this cell-count (積) calculation, and this repository's decipherment and checks (271 = 1 + 6×45, perimeter 54, 中觚 19) stay within confirming that reading.
+- **Status of the reconstructions**: placements of the values 1..270 — antipodal complements (antipodal cells summing to 271, `yukgodo/`), consecutive ring values (`yukgodo2/`), and the other competing conditions — have no direct basis in the plate or the notes. Whether the author intended any such placement must be judged conservatively; this repository treats them only as **interesting hypotheses**. The witness solutions, ranking tables and countermodel experiments show what follows *if* a hypothesis is adopted; they are not a restoration of the original diagram. No numerical probability is assigned to any reconstruction.
+- **How to read the documents**: older wording below and in the sub-documents, such as "strong reconstruction principle" or "high-probability", should be read only as a comparison among hypotheses; this stance takes precedence over it.
+
 ## Confirmed Text
 
 共積二百七十
@@ -30,9 +36,9 @@ If the Cheonsu Yong-o material reprinted immediately before Yukgodo is read as i
 
 directly gives `216=4×54` and `54=6×9`. The strongest direct support from that reprint is therefore equal **aggregates of outer regions** after centre exclusion, and the numerical bridge `54=六九`. It is not itself a literal command for cell-wise antipodal complements; it is an independent criterion for comparing the alternatives.
 
-### Conditional plausibility ranking
+### Relative comparison of value-placement hypotheses (for reference only)
 
-This ranking is conditional on reading the reprint as preparation for Yukgodo. Its criteria are: (i) directness to the preceding transcription, (ii) the construction precedents in `洛書六觚圖`, `逓加洛書數六倍`, and the other Lo Shu diagrams, (iii) the number of arbitrary extra choices, and (iv) experimental cost under the same balance objective.
+This table only compares hypotheses with one another, on the assumption that a value-placement rule existed at all; none of them replaces the existing scholarly reading (a Choyukche-ga series problem). This ranking is conditional on reading the reprint as preparation for Yukgodo. Its criteria are: (i) directness to the preceding transcription, (ii) the construction precedents in `洛書六觚圖`, `逓加洛書數六倍`, and the other Lo Shu diagrams, (iii) the number of arbitrary extra choices, and (iv) experimental cost under the same balance objective.
 
 | Rank | Condition family | Basis for assessment |
 | ---: | --- | --- |
@@ -44,13 +50,13 @@ This ranking is conditional on reading the reprint as preparation for Yukgodo. I
 | 6 | **One 45-cell unit plus a fixed six-cycle value transform** | A clear modern model generating 45 sixfold orbits through one value transformation. It is the strongest additional assumption; neither rotation nor transformation is instructed in the preceding reprint, and its penalty is 300. |
 | 7 | **Arbitrary global non-antipodal complement matching** | Mathematically reaches penalty 7, but the source supplies no criterion for choosing the matching, making it the most arbitrary positional choice. |
 
-The Cheonsu Yong-o reprint is therefore not disproof against antipodal complements. It strongly establishes an independent layer of **ring control, centre exclusion, and regional aggregates**. Once those layers are retained, the first-ranked antipodal-complement reconstruction principle still makes the fewest arbitrary placement choices; the second- and fourth-ranked models simultaneously show why aggregates alone cannot logically force it.
+What the Cheonsu Yong-o reprint shows is therefore a layer of **ring control, centre exclusion, and regional aggregates**, which is fully compatible with the existing cell-count reading. The first-ranked antipodal-complement hypothesis is first only in making fewer arbitrary choices than its rivals; it is not confirmed as the author's intent and remains an interesting hypothesis. The second- and fourth-ranked models together show that aggregates alone do not force it.
 
 ---
 
 # Nakseo Yukgodo Reconstruction Search Project
 
-A Python 3 program to restore the historical grid specifications of Nakseo Yukgodo and search for feasible balanced solutions (witness solutions) under the internal antipodal-complement reconstruction principle.
+A Python 3 program to restore the historical grid specifications of Nakseo Yukgodo and search for feasible balanced solutions (witness solutions) under the antipodal-complement condition, which is treated as an interesting hypothesis.
 
 This project does not assume the restoration of a unique original arrangement or a lost placement rule for Nakseo Yukgodo. It formalizes the cell-count structure of the hexagonal grid confirmed from printed text and the handwritten Naejeok Method, applies the complement-pair construction attested in Choi's other Lo Shu diagrams as an **internal antipodal-complement reconstruction principle**, and analyzes its conditional consequences. It then formalizes the structure of the basic solution space and searches for witness solutions under additional balance constraints separated from historical invariants.
 
@@ -62,13 +68,13 @@ The rule `v(c)+v(-c)=271` is not treated as a directly transcribed instruction i
 
 The solver's antipodal-slot representation is therefore a conditional search space: it is used after adopting this reconstruction principle, not as a proof that the rule follows from the cell-count text alone. The separate [antipodal audit](ANTIPODAL_AUDIT.md) removes that rule and supplies a countermodel preserving the aggregate balances while breaking antipodal value complements. [ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md](ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md) states why this logical non-implication is not an absence of internal historical support.
 
-The earliest in-book starting point for this principle is the Hetu/Lo Shu account in `數原第一`. `併上下數共一十一` and `化裁五格各得一十一數` directly calculate constant sums by pairing the extremes; the following 3×3 Lo Shu places `4+6=9+1=2+8=3+7=10` at opposing positions and fixes central 5. The continuous sequence from `河圖為體` and `洛書為用` to `洛書六觚圖`, `逓加洛書數六倍`, and `54+6=60` materially strengthens the internal basis for the Yukgodo antipodal-complement reconstruction principle. [HETU_LUOSHU_ORIGIN_EVIDENCE.md](HETU_LUOSHU_ORIGIN_EVIDENCE.md) records the quotations and their scope.
+The earliest in-book starting point for this principle is the Hetu/Lo Shu account in `數原第一`. `併上下數共一十一` and `化裁五格各得一十一數` directly calculate constant sums by pairing the extremes; the following 3×3 Lo Shu places `4+6=9+1=2+8=3+7=10` at opposing positions and fixes central 5. The continuous sequence from `河圖為體` and `洛書為用` to `洛書六觚圖`, `逓加洛書數六倍`, and `54+6=60` is compatible with the antipodal-complement hypothesis, but it is circumstantial and does not instruct any Yukgodo value placement. [HETU_LUOSHU_ORIGIN_EVIDENCE.md](HETU_LUOSHU_ORIGIN_EVIDENCE.md) records the quotations and their scope.
 
 ### Why the source title matters: 洛書六觚圖
 
-The author names the diagram **洛書六觚圖**—"Lo Shu Six-Corner Diagram"—rather than merely a six-corner or hexagonal figure. This is a primary naming fact. It does not, by title alone, spell out a cell-placement algorithm. But it is strong internal evidence that the six-corner figure is meant to be read under the book's Lo Shu principles rather than as an unrelated geometric container.
+The author names the diagram **洛書六觚圖** ("Lo Shu Six-Corner Diagram"). This is a primary naming fact. But the name is fully explained by the text's own `逓加洛書數六倍` — 270 = 6×45, six times the Lo Shu number 45, a cell-count relation — which fits the existing Choyukche-ga (cell-count series) reading exactly. Reading an antipodal value-complement placement out of the title goes one step further and is a hypothesis.
 
-That reading gains force from four independent facts documented below: (1) other diagrams explicitly named `洛書…圖` preserve the 3×3 Lo Shu array as their control array; (2) those diagrams use complement pairs as an actual balancing construction, not merely as an after-the-fact pattern; (3) `逓加洛書數六倍` lifts Lo Shu's `k↔10-k` to sixfold ring sizes, and the Naejeok calculation begins with `54+6=60`; and (4) the *Taiyin Numbers*, second method, supplies a central-vacancy, pair-counting precedent. Together these make an equivariant Lo-Shu expansion a high-probability reconstruction principle for **洛書六觚圖**, though still not a literal cell-by-cell instruction.
+The circumstances that make the antipodal-complement hypothesis interesting are the following four facts, documented below. They are compatible with the hypothesis; they are not evidence of the author's intent: (1) other diagrams explicitly named `洛書…圖` preserve the 3×3 Lo Shu array as their control array; (2) those diagrams use complement pairs as an actual balancing construction; (3) `逓加洛書數六倍` lifts Lo Shu's `k↔10-k` to sixfold ring sizes, and the Naejeok calculation begins with `54+6=60`; and (4) the *Taiyin Numbers*, second method, supplies a central-vacancy, pair-counting precedent. As long as no direct position-to-value instruction such as `對觚相合二百七十一` is found, these do not make an equivariant Lo Shu expansion the placement the author intended; the plate and notes speak directly only to a cell count, and the default reading remains the scholarly Choyukche-ga series reading.
 
 ### Internal precedent: *Taiyin Numbers*, second method (二之四)
 
@@ -122,7 +128,7 @@ On the same page the seven-cell miniature is called **圓束樣式**. Its centra
 
 ![Schematic of 圓束樣式](assets/central-seven-void.svg)
 
-The preceding text places `一百四十四隻` within a geometric counting procedure using `倍積`, `從方`, `面數`, and `位數`. Here `隻` counts one member of a pair, an unpaired side, rather than merely an undifferentiated object. Read with the vacant-center 圓束樣式, it is therefore a precedent for counting the individual members of antipodal pair-orbits. It does not literally state a Yukgodo value sum, but it strengthens rather than weakens the pair-structured reconstruction.
+The preceding text places `一百四十四隻` within a geometric counting procedure using `倍積`, `從方`, `面數`, and `位數`. Here `隻` counts one member of a pair, an unpaired side, rather than merely an undifferentiated object. Read with the vacant-center 圓束樣式, it is therefore a precedent for counting the individual members of antipodal pair-orbits. It does not literally state a Yukgodo value sum, and it is neutral with respect to value placement.
 
 | 圓束樣式 | 洛書六觚圖 |
 | --- | --- |
@@ -130,9 +136,9 @@ The preceding text places `一百四十四隻` within a geometric counting proce
 | Six remaining positions = three antipodal pairs | 270 remaining positions = 135 antipodal pairs |
 | `一百四十四隻` counts the individual side of a pair in a geometric procedure | Values 1…270 split into 135 complements summing to 271 |
 
-This is strong internal support for the pairing reconstruction, but it is not a sentence saying that opposite Yukgodo cells sum to 271.
+This correspondence is only formal compatibility, not a sentence saying that opposite Yukgodo cells sum to 271.
 
-The threshold experiment applies all documented Nakseo-family conditions together: Lo Shu's opposite sum 10 and central 5, the 91-complement construction in 洛書九九圖, complement closure on every Yukgodo ring, the three antipodal orbits of 圓束樣式, the sixfold ring complement 60, and all current aggregate balances. A countermodel still satisfies them while breaking antipodal value complements; more than 500 local exchanges with identical ring/axis/side membership do so as well. This is a structural limit of aggregate proxy constraints, not a counterexample to the source's placement principle. Therefore these compound conditions cannot, by themselves, justify a logically derived confidence above 90 percent, but the countermodel does not independently lower the historical interpretation; see [NAKSEO_FAMILY_EVIDENCE.md](NAKSEO_FAMILY_EVIDENCE.md).
+The threshold experiment applies all documented Nakseo-family conditions together: Lo Shu's opposite sum 10 and central 5, the 91-complement construction in 洛書九九圖, complement closure on every Yukgodo ring, the three antipodal orbits of 圓束樣式, the sixfold ring complement 60, and all current aggregate balances. A countermodel still satisfies them while breaking antipodal value complements; more than 500 local exchanges with identical ring/axis/side membership do so as well. This is a structural limit of aggregate proxy constraints, not a counterexample to the source's placement principle. Therefore these compound conditions do not make antipodal complements the author's placement rule, and no numerical probability is assigned to this hypothesis; see [NAKSEO_FAMILY_EVIDENCE.md](NAKSEO_FAMILY_EVIDENCE.md).
 
 ### The exact common denominator: equivariant Lo Shu expansion
 
@@ -167,16 +173,16 @@ Literary numerical values and geometric calculations align exactly, confirming t
 - Total cells 270 = 6×(1+2+...+9) = **6×45** (逓加洛書數六倍)
 - Central row (中觚) of **19 cells** (十九爲中觚數也)
 
-## Reconstruction Hypothesis: Applying the Complement Involution Technique Confirmed in Choi Seok-jeong's Other Diagrams
+## Reconstruction Hypothesis A (interesting hypothesis, not a textual instruction): Applying the Complement Involution Technique Confirmed in Choi Seok-jeong's Other Diagrams
 
 - Place values 1..270 each exactly once (same system as Jisu Gwinumdo 1..30, Huchaek Yonggudo 1..72, etc.)
 - Two values at antipodal (point-symmetric) positions form a complement pair summing to **271** (complement pair technique as in Joongsang Yonggudo, etc.)
 
 Under this hypothesis, ring k sum = 813k and the sum of 18 values on each antipodal axis excluding the center vacancy = 9×271 = 2439 are structurally guaranteed automatically, and the search finds only the balance of sides, sectors, and rays.
 
-## Reconstruction Hypothesis: Consecutive Ring Values (Z3 Arithmetic Reconstruction)
+## Reconstruction Hypothesis B (interesting hypothesis, not a textual instruction): Consecutive Ring Values (Z3 Arithmetic Reconstruction)
 
-`z3_arithmetic_reconstruction.py` formalizes another leading hypothesis. It encodes the arithmetic structure directly supported by the text — the 逓加 ring sizes 6k, the Naejeok chain (54+6=60, 60÷6=10, 2×10−1=19, (10+18)×9=252, 252+19=271), and the central vacancy 虛一 giving 270 — as Z3 constraints, and adds the following hypothesis to recover individual values:
+`z3_arithmetic_reconstruction.py` formalizes another hypothesis. It encodes the arithmetic structure directly supported by the text — the 逓加 ring sizes 6k, the Naejeok chain (54+6=60, 60÷6=10, 2×10−1=19, (10+18)×9=252, 252+19=271), and the central vacancy 虛一 giving 270 — as Z3 constraints, and adds the following hypothesis to recover individual values:
 
 - Place values 1..270 each exactly once
 - Ring k receives the consecutive interval 3k(k−1)+1 … 3k(k+1) (ring 1: 1..6, …, ring 9: 217..270)
@@ -219,7 +225,7 @@ Current confirmed interpretation from these scripts:
 - [INTERDISCIPLINARY.md](file:///home/yjlee/gusuryak-translation/english/06-nakseo-yukgodo/INTERDISCIPLINARY.md) — research handoff materials and claim boundaries
 - [ALGO_OCR_SUCCESS.md](file:///home/yjlee/gusuryak-translation/english/06-nakseo-yukgodo/ALGO_OCR_SUCCESS.md) — Deciphered faint manuscript commentary text and numerical evidence
 - [BING_PARALLEL_OCR.md](BING_PARALLEL_OCR.md) — User-provided Bing-section parallel OCR, working paragraph layout, and comparison with the Naejeok Method
-- [ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md](ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md) — Integrated assessment distinguishing direct transcription from a strong internal reconstruction principle
+- [ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md](ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md) — In-book circumstances for, and limits of, the antipodal-complement hypothesis principle
 - [HETU_LUOSHU_ORIGIN_EVIDENCE.md](HETU_LUOSHU_ORIGIN_EVIDENCE.md) — Hetu complement pairs and Lo Shu antipodal complements in `數原第一`, with the sixfold Yukgodo lift
 - [ALTERNATIVE_CONDITIONS_AUDIT.md](ALTERNATIVE_CONDITIONS_AUDIT.md) — Competing conditions beyond antipodal complements, the Cheonsu Yong-o reprint criterion, and reproducible experiments
 - [COMPARISON.md](file:///home/yjlee/gusuryak-translation/english/06-nakseo-yukgodo/COMPARISON.md) — Comparative verification against existing scholarship
@@ -288,7 +294,7 @@ output/             # solution.json, nakseo_yukgodo.png/.svg, dashboard.png, rep
 
 ## Search Results (based on output/)
 
-**Under the currently adopted hypothesis and objective function, an optimal witness solution reaching the theoretical lower bound of 6.0 was produced.** Verified properties:
+**Under the currently adopted hypothesis and objective function, an optimal witness solution reaching the theoretical lower bound of 6.0 was produced.** This is an exploration on top of a hypothesis, not a restoration of the original diagram. Verified properties:
 
 | Property | Target | Measured |
 |---|---|---|
@@ -304,7 +310,7 @@ Sector and ray sums cannot be exactly equal because cell counts are odd (45 cell
 
 ## Note
 
-This arrangement does not reproduce the Naejeok Method procedure or a unique original layout; it is an optimal witness solution produced by applying the antipodal complement reconstruction hypothesis and a modern balance objective function to the grid specifications restored from the literature. In other words, the antipodal-complement rule is an interesting hypothesis and one of the leading candidate interpretations only — not a confirmed textual condition — and whether the historical diagram actually followed it remains unresolved.
+This arrangement does not reproduce the Naejeok Method procedure or a unique original layout; it is an optimal witness solution produced by applying the antipodal complement reconstruction hypothesis and a modern balance objective function to the grid specifications restored from the literature. In other words, the antipodal-complement rule is only an interesting hypothesis — not a confirmed textual condition — and whether the historical diagram actually followed it remains unresolved.
 
 ## Hypothesis Verification Conclusions (`output/hypotheses.json`)
 

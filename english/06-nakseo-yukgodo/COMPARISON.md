@@ -1,5 +1,8 @@
 # Comparison of Yukgodo Search Algorithms (COMPARISON)
 
+> **Interpretive stance (conservative)**: What the plate, the printed notes and the handwritten 來積法 alone support is a cell-count (積) calculation on a hexagonal grid. This repository follows the existing scholarly reading as the default: the commentary in the published translation of the *Gusuryak* Kun (坤) volume (tr. Jeong Hae-nam and Heo Min, Gyowusa) treats the diagram as a **Choyukche-ga (초육체가) series problem, 1+(6+12+18+…)**. Every value-placement reconstruction discussed in this document (antipodal complements, consecutive ring values, and others) is an **interesting hypothesis** that cannot be claimed to recover the author's intent. Where older wording below says "strong" or "high-probability", read it only as a comparison among hypotheses; this stance takes precedence.
+
+
 This document compares the baseline heuristic search with an experimental generator-constrained search. The latter uses $v(P_t) \equiv 6t \pmod{271}$ as a structural hypothesis; it is not presented as a recovered historical procedure.
 
 ---

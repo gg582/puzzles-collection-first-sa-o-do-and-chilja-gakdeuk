@@ -1,6 +1,9 @@
 # Legitimacy Comparison of the Two Yukgodo Reconstruction Hypotheses: Antipodal Complements vs Consecutive Ring Values
 
-This document places the two plausible reconstruction hypotheses for the 洛書六觚圖 side by side and compares their textual evidence, numerical properties, weaknesses, and decisive criteria. The starting premise is that neither is a confirmed textual condition.
+> **Interpretive stance (conservative)**: What the plate, the printed notes and the handwritten 來積法 alone support is a cell-count (積) calculation on a hexagonal grid. This repository follows the existing scholarly reading as the default: the commentary in the published translation of the *Gusuryak* Kun (坤) volume (tr. Jeong Hae-nam and Heo Min, Gyowusa) treats the diagram as a **Choyukche-ga (초육체가) series problem, 1+(6+12+18+…)**. Every value-placement reconstruction discussed in this document (antipodal complements, consecutive ring values, and others) is an **interesting hypothesis** that cannot be claimed to recover the author's intent. Where older wording below says "strong" or "high-probability", read it only as a comparison among hypotheses; this stance takes precedence.
+
+
+This document places the two reconstruction hypotheses for the 洛書六觚圖 side by side and compares their textual evidence, numerical properties, weaknesses, and decisive criteria. The starting premise is that neither is a confirmed textual condition.
 
 - **Hypothesis A — antipodal complements**: the two values at antipodal (point-symmetric) positions form a complement pair summing to 271. The parent `yukgodo/` package and the witness in `output/solution.json` adopt this hypothesis.
 - **Hypothesis B — consecutive ring values**: ring k receives the consecutive interval 3k(k−1)+1 … 3k(k+1), and values proceed consecutively around each ring. [yukgodo2/](yukgodo2/) implements this hypothesis.
@@ -106,6 +109,6 @@ Both remain unconfirmed. Their legitimacy differs in kind:
 - **A** is a candidate with strong internal coherence (the naming, the family precedents, the pair structure), but it lacks direct transcription and is not logically derivable from the aggregate conditions.
 - **B** is the procedurally simplest candidate and meshes exactly with the cell-count series, but it conflicts with the diagram's name and with the balance grammar of the whole book, and it departs structurally from every measured balance indicator.
 
-On the current textual evidence, A cannot be raised above "strong internal reconstruction candidate", and B cannot be raised above "simple procedural candidate". Neither can be asserted as the original placement of the text.
+Judged from the plate and its notes alone, the diagram is best read, as existing scholarship reads it, as a **Choyukche-ga (cell-count) series problem**. A and B both add a value placement on top of that and are **interesting hypotheses**; the comparison above only sets out how the two differ from each other. Neither has a basis for being called the placement the author intended, and no numerical probability is assigned to either.
 
 Reproduction: A via `python3 main.py` (parent), B via `python3 yukgodo2/solver.py`, indicator comparison via `python3 yukgodo2/compare.py`.

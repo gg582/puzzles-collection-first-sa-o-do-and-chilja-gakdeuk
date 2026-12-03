@@ -1,5 +1,8 @@
 # Antipodal-Complement Audit
 
+> **Interpretive stance (conservative)**: What the plate, the printed notes and the handwritten 來積法 alone support is a cell-count (積) calculation on a hexagonal grid. This repository follows the existing scholarly reading as the default: the commentary in the published translation of the *Gusuryak* Kun (坤) volume (tr. Jeong Hae-nam and Heo Min, Gyowusa) treats the diagram as a **Choyukche-ga (초육체가) series problem, 1+(6+12+18+…)**. Every value-placement reconstruction discussed in this document (antipodal complements, consecutive ring values, and others) is an **interesting hypothesis** that cannot be claimed to recover the author's intent. Where older wording below says "strong" or "high-probability", read it only as a comparison among hypotheses; this stance takes precedence.
+
+
 ## Verdict
 
 `v(c)+v(-c)=271` is **not logically derived** from the presently deciphered Naejeok Method and the geometric values. Lo Shu complementary pair sums, `逓加洛書數六倍`, `54+6=60`, centrally symmetric geometry, and the complementary set 1…270 form strong internal coherence. The Bing-section `圓束樣式` adds a geometrical precedent for a vacant centre; its `一百四十四隻` uses `隻` to count one member of each pair, adding a strong internal precedent for the antipodal-pair unit as well.
@@ -9,7 +12,7 @@ The documentation therefore distinguishes the following two levels.
 | Level | Assessment |
 | --- | --- |
 | 271 cells; 虛一; outer perimeter 54; side length 10; 中觚 19; `19+2×((10+18)×9/2)=271` | Directly or strongly supported by the text and geometry |
-| An antipodal pair’s values sum to 271 | Strong reconstruction condition; no direct wording connecting position and value has been found |
+| An antipodal pair’s values sum to 271 | Interesting hypothesis; no direct wording connecting position and value |
 
 The precedent in the second method (二之四) of *Taiyin Numbers* (〈太陰之數〉) is a minimal model: leave the centre’s unique fixed point empty, and retain the surroundings as pairs (7→6=2×3). It has the same structure as the Yukgodo’s `271→270=2×135`. See the corresponding README section for the full transcription and schematic.
 

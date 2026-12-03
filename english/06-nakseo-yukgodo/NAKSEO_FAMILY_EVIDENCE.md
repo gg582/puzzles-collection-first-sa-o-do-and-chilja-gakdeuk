@@ -1,5 +1,8 @@
 # The 3×3 Lo Shu Origin Rule Across the Nakseo Family and the Yukgodo
 
+> **Interpretive stance (conservative)**: What the plate, the printed notes and the handwritten 來積法 alone support is a cell-count (積) calculation on a hexagonal grid. This repository follows the existing scholarly reading as the default: the commentary in the published translation of the *Gusuryak* Kun (坤) volume (tr. Jeong Hae-nam and Heo Min, Gyowusa) treats the diagram as a **Choyukche-ga (초육체가) series problem, 1+(6+12+18+…)**. Every value-placement reconstruction discussed in this document (antipodal complements, consecutive ring values, and others) is an **interesting hypothesis** that cannot be claimed to recover the author's intent. Where older wording below says "strong" or "high-probability", read it only as a comparison among hypotheses; this stance takes precedence.
+
+
 ## Confirmed shared control array
 
 The actual stored data for the project’s three Nakseo diagrams are all the same 3×3 Lo Shu array, up to rotation or reflection:
@@ -38,9 +41,9 @@ The following three levels are distinct, but point in one direction:
 2. The family includes 洛書九九圖, which uses complementary pairs as an actual balancing construction rule.
 3. The Yukgodo explicitly reproduces the basic Lo Shu complementary sum at the ring level through `逓加洛書數六倍` and `54+6=60`.
 
-Together with the 圓束樣式 in the second method of *Taiyin Numbers*—three antipodal pairs after the centre is left vacant—and the Yukgodo’s `271→270=2×135`, pairing antipodal positions with values summing to 271 accords very closely with the book’s internal numerical-construction grammar.
+Together with the 圓束樣式 in the second method of *Taiyin Numbers*—three antipodal pairs after the centre is left vacant—and the Yukgodo’s `271→270=2×135`, pairing antipodal positions with values summing to 271 is formally compatible with the book’s internal numerical-construction grammar.
 
-This report does not overstate the evidence level. The author’s title **洛書六觚圖** is strong internal grounds for reading the Yukgodo as a subordinate or expanded diagram of Lo Shu principles. These facts, however, add only **strong internal reconstruction evidence** for `v(c)+v(-c)=271`; a Yukgodo text literally commanding that formula has not yet been found. This is compatible with the logical non-derivability shown by the audit countermodels.
+This report does not overstate the evidence level. The author’s title **洛書六觚圖** shows a link between the Yukgodo and the Lo Shu, but that link is fully explained by the cell-count relation `逓加洛書數六倍` (270 = 6×45) and fits the existing scholarly Choyukche-ga series reading. The facts above are only circumstances compatible with `v(c)+v(-c)=271`; no Yukgodo text commands that formula. Together with the logical non-derivability shown by the audit countermodels, the formula is therefore treated only as an interesting hypothesis.
 
 The exact common denominator revealed by the Nakseo-expansion generalisation is equivariance between the positional involution \(\tau\) and the value-complement involution \(\kappa\): `v∘τ=κ∘v`. If this condition is adopted, Yukgodo complementary pairs are necessary; if it is not, they are not. The detailed necessary-and-sufficient proof and reproducible code are in [Nakseo Generalization](../../nakseo-generalization/README.md).
 
@@ -66,6 +69,6 @@ A countermodel still exists. Moreover, an exhaustive scan of local exchanges tha
 
 ![Local countermodel for aggregate proxy constraints](output/antipodal_countermodel.png)
 
-This figure is not a counterexample to the source's placement principle. The exchange is a modern counterfactual that deliberately breaks the very condition under examination, `v∘τ=κ_{271}∘v`; it does not claim that the Naejeok text permits such an exchange. It establishes only that the present **compound proxy conditions** cannot logically derive antipodal complements and hence cannot independently support a confidence claim above 90 percent. The countermodel is not independent negative evidence that the author chose against equivariant placement.
+This figure is not a counterexample to the source's placement principle. The exchange is a modern counterfactual that deliberately breaks the very condition under examination, `v∘τ=κ_{271}∘v`; it does not claim that the Naejeok text permits such an exchange. It establishes only that the present **compound proxy conditions** cannot logically derive antipodal complements. The countermodel is not independent negative evidence that the author chose against equivariant placement.
 
-If a conservative numerical wording is retained, this keeps the approximately 85 percent interpretive reconstruction assessment from being promoted above 90 percent; it supplies no reason, by itself, to lower the estimate below 85 percent. Adding `v∘τ=κ_{271}∘v` immediately forces the rule, but that is an independently adopted historical placement principle, not a new consequence of the other conditions.
+This repository assigns no numerical probability to the antipodal-complement hypothesis and withdraws the "approximately 85 percent" assessment of earlier versions. From the plate and notes alone, the default is the scholarly Choyukche-ga series reading; `v∘τ=κ_{271}∘v` immediately forces antipodal complements if adopted, but it is a separate assumption, not a placement principle confirmed as the author's.

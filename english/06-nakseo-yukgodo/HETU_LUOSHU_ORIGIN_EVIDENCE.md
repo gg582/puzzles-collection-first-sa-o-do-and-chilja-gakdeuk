@@ -1,5 +1,8 @@
 # Hetu and Lo Shu in `數原第一`: Evidence for Yukgodo Antipodal Complements
 
+> **Interpretive stance (conservative)**: What the plate, the printed notes and the handwritten 來積法 alone support is a cell-count (積) calculation on a hexagonal grid. This repository follows the existing scholarly reading as the default: the commentary in the published translation of the *Gusuryak* Kun (坤) volume (tr. Jeong Hae-nam and Heo Min, Gyowusa) treats the diagram as a **Choyukche-ga (초육체가) series problem, 1+(6+12+18+…)**. Every value-placement reconstruction discussed in this document (antipodal complements, consecutive ring values, and others) is an **interesting hypothesis** that cannot be claimed to recover the author's intent. Where older wording below says "strong" or "high-probability", read it only as a comparison among hypotheses; this stance takes precedence.
+
+
 ## Source and scope
 
 This document compares passages confirmed in the Gusuryak-Translation Wiki transcription and commentary for `數原苐一` with Yukgodo's placement principle. The quotations follow the transcription supplied by the user. The aim is not to import modern magic-square theory, but to distinguish the internal evidence supplied by the author's own opening account of Hetu and Lo Shu pairing and position.
@@ -130,6 +133,6 @@ Once adopted, it necessarily gives `v(c)+v(-c)=271`.
 | Yukgodo text | `洛書六觚圖`, `逓加洛書數六倍`, `54+6=60` | Actual sixfold lift and use of the Lo Shu complement relation |
 | Yukgodo geometry/value set | 135 positional pairs and 135 value pairs | A gapless domain for the equivariant extension |
 
-`v(c)+v(-c)=271` is still not a literally transcribed one-line cell-by-cell command in the Yukgodo passage. But the rule no longer rests only on title, geometry, and value-set compatibility. The author first (a) composes constant sums from complementary values, then (b) places complementary Lo Shu values in opposing positions, and subsequently names and calculates Yukgodo as a sixfold Lo Shu figure. This continuous internal evidence materially strengthens the characterization of the condition as a strong internal antipodal-complement reconstruction principle, not an unsupported hypothesis.
+`v(c)+v(-c)=271` is not a cell-by-cell instruction transcribed in the Yukgodo passage. The continuity is interesting: the author first (a) composes constant sums from complementary values, then (b) places complementary Lo Shu values in opposing positions, and subsequently names and calculates Yukgodo as a sixfold Lo Shu figure. But this shows only that the author knew the Lo Shu complement structure, not that he applied it to the Yukgodo's value placement. `洛書數六倍` is fully explained by the cell-count relation 270 = 6×45, and what the plate and notes directly treat is the cell count. The default reading is therefore the scholarly Choyukche-ga series reading, and antipodal complements remain an interesting hypothesis.
 
 Hetu's complement-to-11 and Lo Shu's complement-to-10 apply to different value sets. They do not logically derive a cell-level 271 placement on their own; the countermodel boundary—that aggregate constraints do not force a positional/value correspondence—remains recorded in [ANTIPODAL_AUDIT.md](ANTIPODAL_AUDIT.md).

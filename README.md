@@ -309,6 +309,8 @@ per-cluster `analyze_rotations.py` with `rotation_report.txt` /
 |---|---|---|
 | Nakseo Yukgodo (洛書六觚圖) | `english/06-nakseo-yukgodo/` | `korean/06-nakseo-yukgodo/` |
 
+**Interpretive stance.** Judged from the plate and its notes alone, the diagram is best read, as existing scholarship reads it (the Gyowusa translation's commentary, tr. Jeong Hae-nam and Heo Min), as a **Choyukche-ga (초육체가) series problem**: rings of 6, 12, 18, … wrapping the center, 1+(6+12+18+…), i.e. a cell-count calculation. The value-placement reconstructions in this folder (antipodal complements summing to 271, consecutive ring values, and others) are **interesting hypotheses only**; whether the author intended any of them should be viewed conservatively, and no probability is assigned to them.
+
 The repository contains the 270-cell solution, source commentary analysis,
 geometry tests, JSON metrics, SVG/PNG figures, Siamese-style local-rule
 reverse engineering, and a generation-rule reverse-engineering pass

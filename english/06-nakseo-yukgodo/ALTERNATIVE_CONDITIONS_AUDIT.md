@@ -1,5 +1,8 @@
 # Competing Conditions Beyond Antipodal Complements
 
+> **Interpretive stance (conservative)**: What the plate, the printed notes and the handwritten 來積法 alone support is a cell-count (積) calculation on a hexagonal grid. This repository follows the existing scholarly reading as the default: the commentary in the published translation of the *Gusuryak* Kun (坤) volume (tr. Jeong Hae-nam and Heo Min, Gyowusa) treats the diagram as a **Choyukche-ga (초육체가) series problem, 1+(6+12+18+…)**. Every value-placement reconstruction discussed in this document (antipodal complements, consecutive ring values, and others) is an **interesting hypothesis** that cannot be claimed to recover the author's intent. Where older wording below says "strong" or "high-probability", read it only as a comparison among hypotheses; this stance takes precedence.
+
+
 ## Purpose and common basis
 
 This audit does not fix `v(c)+v(-c)=271` as its only starting point. Six condition families are implemented as alternatives, all retaining a one-time use of `1…270`, the central vacancy (`虛一`), the 271-cell hexagon, and nine rings.

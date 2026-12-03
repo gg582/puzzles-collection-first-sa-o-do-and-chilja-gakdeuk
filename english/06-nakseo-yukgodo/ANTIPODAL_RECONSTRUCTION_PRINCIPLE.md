@@ -1,8 +1,11 @@
-# The Internal Antipodal-Complement Reconstruction Principle
+# The Internal Antipodal-Complement Hypothesis
+
+> **Interpretive stance (conservative)**: What the plate, the printed notes and the handwritten 來積法 alone support is a cell-count (積) calculation on a hexagonal grid. This repository follows the existing scholarly reading as the default: the commentary in the published translation of the *Gusuryak* Kun (坤) volume (tr. Jeong Hae-nam and Heo Min, Gyowusa) treats the diagram as a **Choyukche-ga (초육체가) series problem, 1+(6+12+18+…)**. Every value-placement reconstruction discussed in this document (antipodal complements, consecutive ring values, and others) is an **interesting hypothesis** that cannot be claimed to recover the author's intent. Where older wording below says "strong" or "high-probability", read it only as a comparison among hypotheses; this stance takes precedence.
+
 
 ## Assessment
 
-No currently confirmed Yukgodo transcription contains the one-line position-to-value instruction `v(c)+v(-c)=271`. It would nevertheless be inaccurate to call the condition an unsupported modern constraint or a weak guess. The antipodal-complement condition of **洛書六觚圖** is treated here as a **strong reconstruction principle converging from several independent facts internal to the book**.
+No currently confirmed Yukgodo transcription contains the one-line position-to-value instruction `v(c)+v(-c)=271`. Judged from the plate and its notes alone, the diagram is best read, as existing scholarship reads it, as a Choyukche-ga (cell-count series) problem, and the antipodal-complement condition is treated as an **interesting hypothesis** compatible with some circumstances internal to the book. There is no basis for saying the author intended this placement; the circumstances below only explain why the hypothesis is interesting.
 
 The essential distinction is:
 
@@ -51,8 +54,8 @@ It shows that the complement condition is not an accidental by-product of other 
 
 ## Terminology used here
 
-- Preferred: **internal antipodal-complement reconstruction principle**, **strong internal reconstruction condition**.
-- Avoid: "unsupported hypothesis," or "a constraint derived only from other aggregate sums."
-- Always retain: this is not yet a literally transcribed cell-by-cell command in the Yukgodo text.
+- Preferred: **antipodal-complement hypothesis**, **internal antipodal-complement hypothesis**.
+- Avoid: "strong reconstruction principle", "high-probability reconstruction", numerical probability estimates, and wording that asserts the author's intent.
+- Always retain: this is not an instruction transcribed in the Yukgodo text, and the default reading is the scholarly Choyukche-ga series reading.
 
 The full chain from the `數原第一` Hetu pairs and Lo Shu antipodal complements to the sixfold Yukgodo lift is recorded in [HETU_LUOSHU_ORIGIN_EVIDENCE.md](HETU_LUOSHU_ORIGIN_EVIDENCE.md). The Bing parallel passage placing `包`, `添六`, and `六而一` in a vocabulary of hexagonal count calculation is recorded in [BING_PARALLEL_OCR.md](BING_PARALLEL_OCR.md). The countermodels establishing logical non-implication are recorded in [ANTIPODAL_AUDIT.md](ANTIPODAL_AUDIT.md).

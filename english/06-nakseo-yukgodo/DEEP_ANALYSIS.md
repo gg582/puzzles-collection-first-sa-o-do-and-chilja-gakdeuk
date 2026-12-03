@@ -1,5 +1,8 @@
 # Deep Analysis of Nakseo Yukgodo (洛書六觚圖): Retaining Only the Valid Structure
 
+> **Interpretive stance (conservative)**: What the plate, the printed notes and the handwritten 來積法 alone support is a cell-count (積) calculation on a hexagonal grid. This repository follows the existing scholarly reading as the default: the commentary in the published translation of the *Gusuryak* Kun (坤) volume (tr. Jeong Hae-nam and Heo Min, Gyowusa) treats the diagram as a **Choyukche-ga (초육체가) series problem, 1+(6+12+18+…)**. Every value-placement reconstruction discussed in this document (antipodal complements, consecutive ring values, and others) is an **interesting hypothesis** that cannot be claimed to recover the author's intent. Where older wording below says "strong" or "high-probability", read it only as a comparison among hypotheses; this stance takes precedence.
+
+
 Comparing Yukgodo's numerical landscape with modern mathematical structures leaves a strong, but carefully bounded, conclusion. The core is the **negation structure in $\mathbb{F}_{271}$ and the automatically induced quadratic-residue balance**.
 
 There is no identity with a Paley graph, Riemann-zeta zeros, or GUE eigenvalue statistics; those claims are therefore excluded. What remains is this:
