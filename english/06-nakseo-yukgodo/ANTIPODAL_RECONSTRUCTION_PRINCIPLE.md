@@ -10,31 +10,31 @@ No currently confirmed Yukgodo transcription contains the one-line position-to-v
 The essential distinction is:
 
 \[
-\text{no directly transcribed instruction}\;\not\Rightarrow\;\text{no internal textual basis}.
+\text{compatibility with in-book circumstances}\;\not\Rightarrow\;\text{the author\'s placement intent}.
 \]
 
-## Independent grounds converging on one principle
+## In-book circumstances that make the hypothesis interesting
 
-| Ground | Status | Relevance to the antipodal-complement principle |
+| Circumstance | Status | Relevance to the antipodal-complement hypothesis (compatible only, not evidence of intent) |
 | --- | --- | --- |
-| The author's title `洛書六觚圖` | Direct text | Primary naming evidence that the hexagon is to be read under the book's Lo Shu principles, not as an unrelated rod figure |
+| The author's title `洛書六觚圖` | Direct text | Shows a link to the Lo Shu, but the link is fully explained by the cell-count relation `逓加洛書數六倍` (270 = 6×45) |
 | `數原第一`: `併上下數共一十一` | Direct text | Direct Hetu arithmetic precedent: pair the extremes of 1…10 so each of five cells obtains complement sum 11 |
-| The `數原第一` 3×3 Lo Shu | Direct diagram and text | `4+6=9+1=2+8=3+7=10` at opposing positions, with central 5 fixed: direct coupling of position-involution and value complement |
+| The `數原第一` 3×3 Lo Shu | Direct diagram and text | In the Lo Shu itself, `4+6=9+1=2+8=3+7=10` at opposing positions with central 5 fixed; extending this to the Yukgodo is the hypothesis |
 | `逓加洛書數六倍` | Direct text | Explicitly specifies the nine-ring structure as sixfold Lo Shu numbers |
-| `54+6=60` | Confirmed by the Naejeok calculation | Uses the first and last rings of the sixfold lift of the Lo Shu complements: `6k+6(10-k)=60` |
-| Complement-pair construction in other `洛書…圖` | Internal precedent | In the Lo Shu family, complement pairs are an actual construction method, not merely an after-the-fact pattern |
+| `54+6=60` | Confirmed by the Naejeok calculation | Sum of the cell counts of the first and last rings, `6+54=60`; a cell-count calculation, unrelated to value placement |
+| Complement-pair construction in other `洛書…圖` | Internal precedent | In other Lo Shu diagrams complement pairs are a construction method; there is no evidence it was applied to the Yukgodo |
 | Yukgodo geometry after `虛一` | Geometrically confirmed | The 270 positions split into exactly 135 centrally antipodal pairs |
 | Value set `1…270` | Arithmetically confirmed if the value set is established | The values split into exactly 135 pairs `x↔271-x` |
-| The vacant-centre 7-cell `圓束樣式` | Internal structural supporting evidence | Its `7-1=6=2×3` vacant-centre/antipodal-pair structure points in the same direction as Yukgodo's `271-1=270=2×135` |
+| The vacant-centre 7-cell `圓束樣式` | Internal structural supporting evidence | Its `7-1=6=2×3` vacant-centre structure formally resembles Yukgodo's `271-1=270=2×135` (at the cell-count level) |
 
-The minimal common statement connecting positional opposition and value complementation is equivariance:
+If positional opposition and value complementation are assumed to be connected, the minimal common statement is equivariance:
 
 \[
 v\circ\tau=\kappa_{271}\circ v,
 \qquad \kappa_{271}(x)=271-x.
 \]
 
-Once this reconstruction principle is adopted, every filled position necessarily satisfies
+Once this hypothesis is adopted, every filled position necessarily satisfies
 
 \[
 v(c)+v(-c)=271.
@@ -50,7 +50,7 @@ With the antipodal condition removed, the solver finds countermodels that preser
 \text{aggregate constraints}\;\not\Rightarrow\;v(c)+v(-c)=271.
 \]
 
-It shows that the complement condition is not an accidental by-product of other sum constraints: it must be adopted separately from the Lo Shu family's constructive grammar. It does not negate the historical evidence; it preserves the boundary that a literal cell-by-cell command has not yet been transcribed.
+That is, antipodal complements do not follow from the other sum constraints; they are a separate assumption that has to be adopted. Since no passage in the source instructs that assumption, antipodal complements remain an interesting hypothesis.
 
 ## Terminology used here
 

@@ -66,11 +66,11 @@ It does not directly prescribe cell-wise `v(c)+v(-c)=271`, an arbitrary non-anti
 
 | Family | Mathematical compatibility | Direct link to the preceding reprint | Internal support for a value-position correspondence |
 | --- | --- | --- | --- |
-| Antipodal-complement reconstruction principle | Very good | Indirect: compatible with centre removal and `54=6×9` | Strongest: Lo Shu complement constructions plus the exact 135-pair correspondence |
+| Antipodal-complement hypothesis | Very good | Indirect: compatible with centre removal and `54=6×9` | Most congenial circumstantially (Lo Shu complement constructions, 135-pair correspondence), but no direct support |
 | Opposed-region aggregates only | Very good | **Closest direct link**: `外合` and `各得五十四` | Weak as a cell-level rule |
 | Intra-ring complements | Good | Compatible with `54=6×9` | No source rule selecting the pairs |
 | Global non-antipodal complements | Good | No direct link | Matching choice is arbitrary |
 | Sixfold orbit sums | Good | Compatible with 6 and 9; no rotation instruction | Interesting geometric competitor |
 | 45-cell sixfold generation | Feasible | No direct link | Strongest additional assumption |
 
-The Cheonsu Yong-o reprint therefore substantially reinforces **aggregate balance and the immediate `54=6×9` precedent**. It does not replace the antipodal-complement reconstruction principle; instead, it makes the alternative space precise: ring control and regional aggregates can be distinct from the value-placement rule. At present the internal antipodal-complement principle still preserves the Lo Shu family's positional/value construction precedents with the fewest additional choices, while the experiments again confirm that aggregates alone do not logically force it.
+What the Cheonsu Yong-o reprint shows is therefore **centre exclusion, regional aggregates and the immediate `54=6×9` precedent**, which is fully compatible with the existing cell-count reading. The reprint only makes the alternative space precise — ring control and regional aggregates can be distinct from the value-placement rule — and supports no value-placement hypothesis. The antipodal-complement hypothesis in the table leads only in needing fewer additional assumptions than its rivals; it is not confirmed as the author's intent and remains an interesting hypothesis. The experiments again confirm that aggregates alone do not force it.

@@ -33,16 +33,16 @@ The current transcription baseline is:
 
 - In `六而一得一十乃每一包敉也`, the character is **包**, not 危. The mathematical function of `包敉` is unresolved; the correction does not change the numerical calculation network.
 - In `去中觚為而假樣也` and `假積`, the character is **假**, not 展. The former "unfolding" reading is withdrawn. The wording is compatible with setting up an auxiliary figure or assumed area calculation after `去中觚`, but its exact function is unresolved.
-- In `今有方箭束一百四十四隻問外周幾何`, `隻` counts one side of a pair, an unpaired member. Read with the vacant-center 圓束樣式, this strongly indicates counting the individual members of a pair structure.
+- In `今有方箭束一百四十四隻問外周幾何`, `隻` counts one side of a pair, an unpaired member. Read with the vacant-center 圓束樣式, this can be read as counting the individual members of a pair structure. That concerns the unit for counting cells, however, and is unrelated to value placement.
 
-The revised hypothesis is consequently both stricter and stronger:
+The assessment after the transcription corrections is:
 
 1. The Naejeok Method strongly supports the **geometric cell-count calculation** `271=19+2((10+18)/2×9)` for the central row and two trapezoidal regions.
-2. `隻` and 圓束樣式 strengthen the in-book precedent for individual members of antipodal pair-orbits after a central vacancy.
+2. `隻` and 圓束樣式 are circumstances about the counting unit after a central vacancy; they are neutral with respect to value placement.
 3. The auditable diagrams across the book repeatedly use equivariance as a control-array rule, a local placement rule, and a complement-pair construction rule.
-4. The Yukgodo text still lacks a literal instruction such as `對觚相合二百七十一`. Thus `v(c)+v(-c)=271` remains a strong reconstruction condition synthesized from the evidence, not a direct transcription.
+4. The Yukgodo text still lacks a literal instruction such as `對觚相合二百七十一`. Thus `v(c)+v(-c)=271` is only an interesting hypothesis compatible with these circumstances, not a direct transcription. From the plate and notes alone, the default is the scholarly Choyukche-ga (cell-count) series reading.
 
-The key change is not merely that pairs can be counted: `隻` counts **one member of a pair**, bringing the reading closer to a correspondence between positional pairs and value pairs. This linguistic support does not alone calculate the value sum 271, so the logical boundary established by the countermodel audit remains in force.
+The `隻` reading can be compatible with a correspondence between positional pairs and value pairs, but it is not taken as support for one. This linguistic circumstance does not calculate the value sum 271, so the logical boundary established by the countermodel audit remains in force.
 
 ## Reproduction
 

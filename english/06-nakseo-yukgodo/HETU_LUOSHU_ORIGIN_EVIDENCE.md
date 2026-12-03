@@ -39,7 +39,7 @@ x+(11-x)=11.
 
 The important point is that `併上下數共一十一` is not merely a total-sum calculation. It is a procedure pairing the extreme values so that each of five cells obtains 11 (`化裁五格各得一十一數`). The opening numerical theory of *Gusuryak* therefore already uses **complement pairs as actual computational and constructive units**.
 
-The Heaven/Earth partition by itself does not command an antipodal spatial placement. It is nevertheless a direct arithmetic precedent for the reconstruction principle that pairs `1…270` as `x↔271-x`.
+The Heaven/Earth partition by itself does not command an antipodal spatial placement. Composing complements of the extreme values pairwise is arithmetic that resembles the hypothesis pairing `1…270` as `x↔271-x`, but it is not evidence that this was applied to the Yukgodo.
 
 ## 2. Lo Shu: direct coupling of positional opposition and value complement
 

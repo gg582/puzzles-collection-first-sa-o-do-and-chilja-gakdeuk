@@ -31,8 +31,8 @@ Up to this layer the two hypotheses coincide completely; they differ only in the
 | 來積法 as a whole | neutral — it is count (積) arithmetic, placement-free | neutral — same |
 | `逓加` ("adding successively") vocabulary | indirect — read as sixfold rings of Lo Shu numbers | affinity — the sequential-accumulation vocabulary meshes with ring-wise consecutive accumulation |
 | 六包一 series (Gyowusa ed. p. 11: 1+(6+12+…+54)) | neutral — only the cell-count structure matches | matches the cell-count structure term by term — but the series is a count, not a value placement |
-| the name `洛書`六觚圖 | strong support — the essence of the Lo Shu is antipodal complement pairs (sum 10, center 5) | unsupported — uses no Lo Shu property, leaving the name meaningless |
-| complement-pair construction precedents in sibling diagrams (洛書九九圖 etc.) | strong support — complement pairs serve as an actual construction rule | violated — conflicts with the balance-construction grammar |
+| the name `洛書`六觚圖 | circumstantially congenial — resembles the Lo Shu antipodal complement pairs (sum 10, center 5), though the name is also explained by the 6×45 cell-count relation | uses no Lo Shu property in the value placement (the name is explainable by the cell-count relation) |
+| complement-pair construction precedents in sibling diagrams (洛書九九圖 etc.) | circumstantially congenial — in other diagrams complement pairs serve as a construction rule | violated — conflicts with the balance-construction grammar |
 | 圓束樣式 (vacant center, pair units; Gyowusa ed. p. 48) | support — the minimal precedent of pair structure after a central vacancy | neutral — only the vacancy is shared |
 | the sixfold lift in 逓加洛書數六倍 (54+6=60) | support — `k↔10-k` lifted to `6k↔6(10-k)` | neutral |
 | a direct placement command | none | none |
@@ -106,7 +106,7 @@ These indicators of B are independent of the start-point normalization: the D6 a
 
 Both remain unconfirmed. Their legitimacy differs in kind:
 
-- **A** is a candidate with strong internal coherence (the naming, the family precedents, the pair structure), but it lacks direct transcription and is not logically derivable from the aggregate conditions.
+- **A** is an interesting hypothesis compatible with in-book circumstances (the naming, the family precedents, the pair structure), but it lacks direct transcription and is not logically derivable from the aggregate conditions.
 - **B** is the procedurally simplest candidate and meshes exactly with the cell-count series, but it conflicts with the diagram's name and with the balance grammar of the whole book, and it departs structurally from every measured balance indicator.
 
 Judged from the plate and its notes alone, the diagram is best read, as existing scholarship reads it, as a **Choyukche-ga (cell-count) series problem**. A and B both add a value placement on top of that and are **interesting hypotheses**; the comparison above only sets out how the two differ from each other. Neither has a basis for being called the placement the author intended, and no numerical probability is assigned to either.

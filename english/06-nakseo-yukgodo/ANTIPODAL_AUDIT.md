@@ -5,7 +5,7 @@
 
 ## Verdict
 
-`v(c)+v(-c)=271` is **not logically derived** from the presently deciphered Naejeok Method and the geometric values. Lo Shu complementary pair sums, `逓加洛書數六倍`, `54+6=60`, centrally symmetric geometry, and the complementary set 1…270 form strong internal coherence. The Bing-section `圓束樣式` adds a geometrical precedent for a vacant centre; its `一百四十四隻` uses `隻` to count one member of each pair, adding a strong internal precedent for the antipodal-pair unit as well.
+`v(c)+v(-c)=271` is **not logically derived** from the presently deciphered Naejeok Method and the geometric values. Lo Shu complementary pair sums, `逓加洛書數六倍`, `54+6=60`, centrally symmetric geometry, and the complementary set 1…270 are formally compatible with one another. The Bing-section `圓束樣式` adds a geometrical precedent for a vacant centre; its `一百四十四隻` uses `隻` to count one member of each pair, but these are circumstances about counting cells and do not instruct a value placement, so antipodal complements remain an interesting hypothesis.
 
 The documentation therefore distinguishes the following two levels.
 
@@ -43,7 +43,7 @@ Therefore, even with the other balance targets and these aggregate values used b
 
 ![Local countermodel for aggregate proxy constraints](output/antipodal_countermodel.png)
 
-This countermodel does not mean that there is little historical reason to adopt the principle, nor that the source rejects antipodal complements. It is only a counterfactual constructed by intentionally removing `v∘τ=κ_{271}∘v` for the test. Thus, it is a boundary that prevents logical certainty above 90 percent; it is not negative evidence that by itself lowers the interpretive plausibility of the source.
+This countermodel is a counterfactual constructed by intentionally removing `v∘τ=κ_{271}∘v` for the test. What it shows is that antipodal complements are not derived from the other conditions; since the source also contains no passage instructing that condition, antipodal complements remain an interesting hypothesis. This repository assigns no numerical probability to it.
 
 ## Relation to the decipherment of the Naejeok Method
 
@@ -53,4 +53,4 @@ The most coherent latter calculation network has the following geometrical accum
 271 = 19 + 2\left(\frac{10+18}{2}\times9\right).
 \]
 
-It explains the 中觚 and the decomposition into two isomorphic trapezoidal-field (梯田) regions. However, here 271 is the total number of cells; the confirmed text contains no sentence such as `對觚相合二百七十一` or `相對二數合二百七十一` that instructs the antipodal sum of cell values. The strengthened Naejeok decipherment and the strong internal motivation for the antipodal-complement reconstruction principle are therefore recognised, but they are not merged into the same evidential level.
+It explains the 中觚 and the decomposition into two isomorphic trapezoidal-field (梯田) regions. However, here 271 is the total number of cells; the confirmed text contains no sentence such as `對觚相合二百七十一` or `相對二數合二百七十一` that instructs the antipodal sum of cell values. The strengthened Naejeok decipherment and the interest of the antipodal-complement hypothesis are therefore recognised, but they are not merged into the same evidential level.

@@ -33,7 +33,7 @@ The Yukgodo’s confirmed phrase `逓加洛書數六倍` lifts the Lo Shu number
 
 In fact, the Naejeok Method calculates the first complementary ring pair as `54+6=60`. This exactly agrees with lifting the Lo Shu complementary pair sum to the Yukgodo ring structure.
 
-## Weight for the Yukgodo antipodal-complement reconstruction principle
+## Relation to the Yukgodo antipodal-complement hypothesis (circumstantial only)
 
 The following three levels are distinct, but point in one direction:
 
@@ -59,7 +59,7 @@ This cannot be assessed by counting only favorable examples. `python3 tests/test
 
 The first full-expansion failures are `17+71=88` in Gugudo (not 82), `23+13=36` in Ogudo (not 34), and `31+58=89` in Chilgudo (not 64). Because the existing Chilgudo transcription contains some values reconstructed under its documented rule, this is not a claim about a universal original rule for that diagram; it is a check that the stored diagram data do not show full positional equivariance.
 
-The exact common denominator is therefore not "every expanded cell repeats the same complement placement." What all three diagrams repeat is the position-involution/value-complement equivariance of the **3×3 Lo Shu control layer**. Gugudo then adds a separate local construction using 91-complement pairs. For Yukgodo, extending that control layer to 270 cells is a strong internal reconstruction principle, not a direct precedent already executed across every expanded cell of the other diagrams. This negative result deliberately limits the evidence to its actual scope without making the reconstruction principle unsupported.
+The exact common denominator is therefore not "every expanded cell repeats the same complement placement." What all three diagrams repeat is the position-involution/value-complement equivariance of the **3×3 Lo Shu control layer**. Gugudo then adds a separate local construction using 91-complement pairs. For Yukgodo, extending that control layer to 270 cells is an interesting hypothesis, not a direct precedent already executed across every expanded cell of the other diagrams. This negative result deliberately limits the evidence to its actual scope and keeps the antipodal-complement reading at the level of a hypothesis.
 
 ## Compound-condition threshold experiment
 

@@ -42,7 +42,7 @@ This table only compares hypotheses with one another, on the assumption that a v
 
 | Rank | Condition family | Basis for assessment |
 | ---: | --- | --- |
-| 1 | **Internal antipodal-complement reconstruction principle** | Retains the Lo Shu family's positional/value complement precedents, the exact correspondence of 135 positional and 135 value pairs, and the ring relation `6k↔6(10-k)` totaling 60. It is compatible with the preceding `去中宮` and `54=6×9`, with penalty 6 and zero ring/axis deviation. A literal cell-by-cell command remains untranscribed. |
+| 1 | **Antipodal-complement hypothesis** (interesting hypothesis) | Retains the Lo Shu family's positional/value complement precedents, the exact correspondence of 135 positional and 135 value pairs, and the ring relation `6k↔6(10-k)` totaling 60. It is compatible with the preceding `去中宮` and `54=6×9`, with penalty 6 and zero ring/axis deviation. A literal cell-by-cell command remains untranscribed. |
 | 2 | **Nine Lo Shu rings plus regional aggregates, with a separate placement method** | Closest to the preceding `外合` and `各得五十四`, while retaining Yukgodo's `逓加洛書數六倍`. It does not determine a value-position rule because the separate method is not transcribed. |
 | 3 | **Intra-ring non-antipodal complement pairs** | Complement pairs within each ring automatically give `813k`; experimental penalty is also low at 10. No source criterion chooses adjacent, or any other, pair locations. |
 | 4 | **Opposed-region aggregates only** | Most resembles the preceding aggregate procedure and has a genuine penalty-6 non-antipodal countermodel. Precisely for that reason it is too weak as a cell-level placement rule. |
@@ -58,7 +58,7 @@ What the Cheonsu Yong-o reprint shows is therefore a layer of **ring control, ce
 
 A Python 3 program to restore the historical grid specifications of Nakseo Yukgodo and search for feasible balanced solutions (witness solutions) under the antipodal-complement condition, which is treated as an interesting hypothesis.
 
-This project does not assume the restoration of a unique original arrangement or a lost placement rule for Nakseo Yukgodo. It formalizes the cell-count structure of the hexagonal grid confirmed from printed text and the handwritten Naejeok Method, applies the complement-pair construction attested in Choi's other Lo Shu diagrams as an **internal antipodal-complement reconstruction principle**, and analyzes its conditional consequences. It then formalizes the structure of the basic solution space and searches for witness solutions under additional balance constraints separated from historical invariants.
+This project does not assume the restoration of a unique original arrangement or a lost placement rule for Nakseo Yukgodo. It formalizes the cell-count structure of the hexagonal grid confirmed from printed text and the handwritten Naejeok Method, applies the complement-pair construction attested in Choi's other Lo Shu diagrams as an **antipodal-complement hypothesis**, and analyzes its conditional consequences. It then formalizes the structure of the basic solution space and searches for witness solutions under additional balance constraints separated from historical invariants.
 
 ## Evidence protocol for the antipodal-complement claim
 
@@ -66,7 +66,7 @@ This project does not assume the restoration of a unique original arrangement or
 
 The rule `v(c)+v(-c)=271` is not treated as a directly transcribed instruction in the presently confirmed Yukgodo text. Directly supported by text and calculation are: 271 cells, 270 after the central vacancy, perimeter 54, side length 10, a central row of 19, and the strongly coherent count decomposition `19 + 2×((10+18)×9/2) = 271`. `逓加洛書數六倍` and `54+6=60` are exactly compatible with lifting the Lo Shu complement pairs to sixfold ring sizes; by themselves they do not state a position-to-value correspondence.
 
-The solver's antipodal-slot representation is therefore a conditional search space: it is used after adopting this reconstruction principle, not as a proof that the rule follows from the cell-count text alone. The separate [antipodal audit](ANTIPODAL_AUDIT.md) removes that rule and supplies a countermodel preserving the aggregate balances while breaking antipodal value complements. [ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md](ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md) states why this logical non-implication is not an absence of internal historical support.
+The solver's antipodal-slot representation is therefore a conditional search space: it is used after adopting this hypothesis, not as a proof that the rule follows from the cell-count text alone. The separate [antipodal audit](ANTIPODAL_AUDIT.md) removes that rule and supplies a countermodel preserving the aggregate balances while breaking antipodal value complements. [ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md](ANTIPODAL_RECONSTRUCTION_PRINCIPLE.md) states why this logical non-implication is not an absence of internal historical support.
 
 The earliest in-book starting point for this principle is the Hetu/Lo Shu account in `數原第一`. `併上下數共一十一` and `化裁五格各得一十一數` directly calculate constant sums by pairing the extremes; the following 3×3 Lo Shu places `4+6=9+1=2+8=3+7=10` at opposing positions and fixes central 5. The continuous sequence from `河圖為體` and `洛書為用` to `洛書六觚圖`, `逓加洛書數六倍`, and `54+6=60` is compatible with the antipodal-complement hypothesis, but it is circumstantial and does not instruct any Yukgodo value placement. [HETU_LUOSHU_ORIGIN_EVIDENCE.md](HETU_LUOSHU_ORIGIN_EVIDENCE.md) records the quotations and their scope.
 
@@ -252,7 +252,7 @@ The decipherment reliability and academic status criteria for this handwritten c
 * The handwritten commentary is supported with high confidence as a **calculation chain for deriving the cumulative count of the hexagonal arrangement (Total Counter-Count Calculation)**, not a spatial arrangement of numbers.
 
 ### 2. Computational Graph of Manually Deciphered Values
-The core numerical values in the manually deciphered original commentary ($54, 60, 10, 20, 19, 252, 504, 271, 270$) form a strong algebraic calculation chain.
+The core numerical values in the manually deciphered original commentary ($54, 60, 10, 20, 19, 252, 504, 271, 270$) form a consistent algebraic calculation chain (of cell counts, not of a value placement).
 
 ```
 置外周五十四，添六得六十      54 + 6 = 60          ┐ 60 is the hub of two paths:
@@ -310,7 +310,7 @@ Sector and ray sums cannot be exactly equal because cell counts are odd (45 cell
 
 ## Note
 
-This arrangement does not reproduce the Naejeok Method procedure or a unique original layout; it is an optimal witness solution produced by applying the antipodal complement reconstruction hypothesis and a modern balance objective function to the grid specifications restored from the literature. In other words, the antipodal-complement rule is only an interesting hypothesis — not a confirmed textual condition — and whether the historical diagram actually followed it remains unresolved.
+This arrangement does not reproduce the Naejeok Method procedure or a unique original layout; it is an optimal witness solution produced by applying the antipodal-complement hypothesis and a modern balance objective function to the grid specifications restored from the literature. In other words, the antipodal-complement rule is only an interesting hypothesis — not a confirmed textual condition — and whether the historical diagram actually followed it remains unresolved.
 
 ## Hypothesis Verification Conclusions (`output/hypotheses.json`)
 
@@ -354,7 +354,7 @@ python3 -m yukgodo.reverse    # verification → output/reverse_engineering.{jso
 mod 5 residue class coloring is a technique repeatedly used throughout the Gusuryak analysis (e.g., `mod5_residue_diagram.py` for section 02's Ojagakdeuk, the Hadosaodo 5-coloring document for section 01).
 In this project, `yukgodo/mod5.py` separates the witness solution into 5 layers by residue class (54 cells each) and exhaustively examines D6 symmetry 12 elements × all layer pairs.
 
-**Antipodal-complement reconstruction principle: mod-5 consequence (computational verification)**: Residue layers 2↔4 and 1↔0 are fully congruent at 54/54 under 180° rotation (point symmetry), and residue layer 3 is self-symmetric. No other symmetries exist (maximum overlap 13–17/54 for other pairs). This is an algebraic consequence derived from the antipodal action $r \mapsto (1-r) \bmod 5$ under $S=271 \equiv 1 \pmod 5$.
+**Antipodal-complement hypothesis: mod-5 consequence (computational verification)**: Residue layers 2↔4 and 1↔0 are fully congruent at 54/54 under 180° rotation (point symmetry), and residue layer 3 is self-symmetric. No other symmetries exist (maximum overlap 13–17/54 for other pairs). This is an algebraic consequence derived from the antipodal action $r \mapsto (1-r) \bmod 5$ under $S=271 \equiv 1 \pmod 5$.
 
 **Derived theorem (mod N generalization)**: If all pair sums under a positional involution π(π²=id) equal a constant S, then for any modulus m, π acts on mod m residue classes as **r ↦ (S−r) mod m**. The reason is four steps:
 
